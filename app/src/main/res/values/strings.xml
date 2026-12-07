@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">NUorderingsystem</string>
+    <string name="dashboard_title">NU Ordering</string>
+    <string name="welcome_default">Welcome!</string>
+    <string name="welcome_greeting">Welcome, %1$s!</string>
+    <string name="btn_logout">Log out</string>
 </resources>
